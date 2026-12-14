@@ -69,3 +69,4 @@ Higher saturation settings compress peaks slightly; use the output gain control 
 Audiothing Vinyl Strip is a product of AudioThing. Windows is a trademark of Microsoft Corporation. All other product names belong to their respective owners.
 
 <!-- m:3fa1ef01de -->
+
